@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KRS Key System - Access</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>KRS Key System</h1>
+    <p>Please enter your access key:</p>
+    <input type="password" id="keyInput" placeholder="Enter key" />
+    <button onclick="checkKey()">Unlock</button>
+    <p id="error" class="error"></p>
+  </main>
+
+  <script>
+    function checkKey() {
+      const key = document.getElementById('keyInput').value;
+      if (key === '88690') {
+        window.location.href = 'krs.html';
+      } else {
+        document.getElementById('error').textContent = 'Incorrect key. Try again.';
+      }
+    }
+  </script>
+</body>
+</html>
